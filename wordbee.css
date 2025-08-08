@@ -1,0 +1,1520 @@
+* {
+    margin: 0;
+    /* width: 100%; */
+}
+
+
+body {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    height: 100%;
+}
+
+header {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    border-bottom: 1px solid #bebebe;
+    position: fixed;
+    width: 100%;
+    background-color: white;
+    flex-wrap: wrap;
+    z-index: 100;
+}
+
+#right {
+    display: flex;
+    flex-direction: row;
+    gap: 1rem;
+    /* padding: 1rem; */
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+#iconandgame {
+    cursor: pointer;
+}
+
+#menu {
+    display: inline-block;
+    cursor: pointer;
+    transition: margin-left 0.5;
+    padding: 20px;
+}
+
+.bar1,
+.bar2,
+.bar3 {
+    width: 20px;
+    height: 3px;
+    background-color: #333;
+    margin: 3px 0;
+    transition: 0.4s;
+}
+
+.change .bar1 {
+    transform: translate(0, 5.8px) rotate(-45deg);
+}
+
+.change .bar2 {
+    opacity: 0;
+}
+
+.change .bar3 {
+    transform: translate(0, -5.8px) rotate(45deg);
+}
+
+#menuSideBar {
+    /* display: flex;
+    flex-direction: column;
+    align-items: flex-start; */
+    background-color: white;
+    height: calc(100vh - 3.9rem);
+    bottom: 0;
+    width: 0;
+    position: fixed;
+    /* top: 3.9rem; */
+    left: 0;
+    overflow-x: hidden;
+    /* padding-top: 60px; */
+    transition: 0.2s;
+    padding: 0;
+    overflow-y: scroll;
+    z-index: 100;
+
+}
+
+#sidebar-img {
+    background-origin: content-box;
+    background-color: #f8f8f8;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: nowrap;
+    overflow: hidden;
+    /* margin-left: 50px; */
+}
+
+#sidebar-img h2 {
+    font: 28px;
+}
+
+#sidebar-img p {
+    font: 16px;
+}
+
+#sidebar-img a {
+    color: #f8f8f8;
+    font: 14px Arial;
+    font-weight: 600;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: nowrap;
+    padding: .8rem .7rem;
+    border-radius: 24px;
+    background: #121212;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+
+#sidebar-heading-text {
+    position: absolute;
+    top: 12%;
+    left: 47%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    text-align: center;
+    align-items: center;
+    gap: 1rem;
+}
+
+#sidebar:hover {
+    color: #f1f1f1;
+}
+
+#menu .closebtn {
+    position: absolute;
+    top: 0;
+    right: 25px;
+    font-size: 25px;
+    margin-left: 50px;
+}
+
+.vertical-line {
+    display: inline-block;
+    width: 1px;
+    height: 20px;
+    background-color: #000;
+    /* or any color */
+    margin: 0;
+}
+
+#game {
+    font-family: 'Georgia', serif;
+    font-weight: bolder;
+    font-size: 28px;
+}
+
+#left {
+    display: flex;
+    flex-direction: row;
+    gap: 1rem;
+    padding: 0.5rem;
+    flex-wrap: wrap;
+}
+
+#subscribe {
+    background-color: black;
+    color: white;
+    border: none;
+    border-radius: 7%;
+    width: 8rem;
+    height: 2.5rem;
+}
+
+#subscribe:hover {
+    background-color: #4b4b4b;
+    cursor: pointer;
+}
+
+#login {
+    background-color: white;
+    border: 1px solid black;
+    border-radius: 7%;
+    width: 6rem;
+    height: 2.5rem;
+}
+
+#login:hover {
+    background-color: #000;
+    color: white;
+    cursor: pointer;
+}
+
+@media screen and (max-height: 450px) {
+    .sidebar {
+        padding-top: 15px;
+    }
+
+    .sidebar a {
+        font-size: 18px;
+    }
+}
+
+#expand-all {
+    width: 100%;
+    display: flex;
+    flex-direction: row-reverse;
+}
+
+
+#expand {
+    background-color: white;
+    border: none;
+    font-style: bold;
+    padding: 1rem;
+    font-size: smaller;
+}
+
+#News {
+    padding-left: 1rem;
+    padding-bottom: .5rem;
+    width: 100%;
+}
+
+#link {
+    display: flex;
+    padding-top: 1rem;
+    padding-bottom: 0.3rem;
+    width: 100%;
+}
+
+#link img {
+    padding-left: 1rem;
+}
+
+#link a {
+    text-decoration: none;
+    color: #000;
+    padding-left: .5rem;
+}
+
+#link:hover {
+    background-color: rgb(244, 247, 246);
+    cursor: pointer;
+}
+
+#new-york-times-games {
+    padding-top: 1rem;
+}
+
+
+.theCrossworld {
+    width: 90%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    cursor: pointer;
+    border-bottom: 1px solid rgb(214, 214, 214);
+    padding: .75rem;
+    border-left: .4rem solid transparent;
+}
+
+.theCrossworld:hover {
+    border-left: .4rem solid rgb(141, 178, 190);
+    transform: none;
+    transition: none;
+    background-color: #9b9b9b17;
+}
+
+
+.theCrossworld-heading {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 1rem;
+    cursor: pointer;
+    font-style: bold;
+}
+
+.theMini {
+    width: 90%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    cursor: pointer;
+    border-bottom: 1px solid rgb(214, 214, 214);
+    padding: .75rem;
+    border-left: .4rem solid transparent;
+}
+
+.theMini:hover {
+    border-left: .4rem solid rgba(145, 178, 189, 0.774);
+    transform: none;
+    transition: none;
+    background-color: #9b9b9b17;
+}
+
+
+.theMini-heading {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 1rem;
+    cursor: pointer;
+    font-style: bold;
+}
+
+.theConnections {
+    width: 90%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    cursor: pointer;
+    border-bottom: 1px solid rgb(214, 214, 214);
+    padding: .75rem;
+    border-left: .4rem solid transparent;
+}
+
+.theConnections:hover {
+    border-left: .4rem solid rgb(255, 198, 253);
+    transform: none;
+    transition: none;
+    background-color: #9b9b9b17;
+}
+
+
+.theConnections-heading {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 1rem;
+    cursor: pointer;
+    font-style: bold;
+}
+
+.theSpellbee {
+    width: 90%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    cursor: pointer;
+    border-bottom: 1px solid rgb(214, 214, 214);
+    padding: .75rem;
+    border-left: .4rem solid transparent;
+}
+
+.theSpellbee:hover {
+    border-left: .4rem solid rgb(242, 253, 80);
+    transform: none;
+    transition: none;
+    background-color: #9b9b9b17;
+}
+
+
+.theSpellbee-heading {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 1rem;
+    cursor: pointer;
+    font-style: bold;
+}
+
+.theWordle {
+    width: 90%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    cursor: pointer;
+    border-bottom: 1px solid rgb(214, 214, 214);
+    padding: .75rem;
+    border-left: .4rem solid transparent;
+}
+
+.theWordle:hover {
+    border-left: .4rem solid rgb(176, 184, 181);
+    transform: none;
+    transition: none;
+    background-color: #9b9b9b17;
+}
+
+
+.theWordle-heading {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 1rem;
+    cursor: pointer;
+    font-style: bold;
+}
+
+.theLetterBox {
+    width: 90%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    cursor: pointer;
+    border-bottom: 1px solid rgb(214, 214, 214);
+    padding: .75rem;
+    border-left: .4rem solid transparent;
+}
+
+.theLetterBox:hover {
+    border-left: .4rem solid rgb(247, 139, 139);
+    transform: none;
+    transition: none;
+    background-color: #9b9b9b17;
+}
+
+
+.theLetterBox-heading {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 1rem;
+    cursor: pointer;
+    font-style: bold;
+}
+
+.theStrands {
+    width: 90%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    cursor: pointer;
+    border-bottom: 1px solid rgb(214, 214, 214);
+    padding: .75rem;
+    border-left: .4rem solid transparent;
+}
+
+.theStrands:hover {
+    border-left: .4rem solid rgb(158, 177, 184);
+    transform: none;
+    transition: none;
+    background-color: #9b9b9b17;
+}
+
+
+.theStrands-heading {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 1rem;
+    cursor: pointer;
+    font-style: bold;
+}
+
+.theTiles {
+    width: 90%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    cursor: pointer;
+    border-bottom: 1px solid rgb(157, 255, 170);
+    padding: .75rem;
+    border-left: .4rem solid transparent;
+}
+
+.theTiles:hover {
+    border-left: .4rem solid rgb(141, 178, 190);
+    transform: none;
+    transition: none;
+    background-color: #9b9b9b17;
+}
+
+
+.theTiles-heading {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 1rem;
+    cursor: pointer;
+    font-style: bold;
+}
+
+.theSudoku {
+    width: 90%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    cursor: pointer;
+    border-bottom: 1px solid rgb(214, 214, 214);
+    padding: .75rem;
+    border-left: .4rem solid transparent;
+}
+
+.theSudoku:hover {
+    border-left: .4rem solid rgb(252, 182, 102);
+    transform: none;
+    transition: none;
+    background-color: #9b9b9b17;
+}
+
+
+.theSudoku-heading {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 1rem;
+    cursor: pointer;
+    font-style: bold;
+}
+
+
+
+
+#viewallgame {
+    width: 100%;
+    padding: 1rem;
+}
+
+#viewallgame:hover {
+    background-color: #9b9b9b17;
+    cursor: pointer;
+}
+
+#viewallgame p {
+    font-weight: bold;
+}
+
+#theCrossworld-options {
+    overflow: hidden;
+    height: 0;
+    transition: height 0.3s ease;
+}
+
+#theCrossworld-options ul {
+    list-style: none;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+#theCrossworld-options li {
+    padding: .5rem;
+}
+
+#theMini-options {
+    overflow: hidden;
+    height: 0;
+    transition: height 0.3s ease;
+}
+
+#theMini-options ul {
+    list-style: none;
+    overflow: hidden;
+    cursor: pointer;
+
+}
+
+#theMini-options li {
+    padding: .5rem;
+}
+
+#theConnections-options {
+    overflow: hidden;
+    height: 0;
+    transition: height 0.3s ease;
+}
+
+#theConnections-options ul {
+    list-style: none;
+    overflow: hidden;
+    cursor: pointer;
+
+}
+
+#theConnections-options li {
+    padding: .5rem;
+}
+
+#theSpellbee-options {
+    overflow: hidden;
+    height: 0;
+    transition: height 0.3s ease;
+}
+
+#theSpellbee-options ul {
+    list-style: none;
+    overflow: hidden;
+    cursor: pointer;
+
+}
+
+#theSpellbee-options li {
+    padding: .5rem;
+}
+
+#theWordle-options {
+    overflow: hidden;
+    height: 0;
+    transition: height 0.3s ease;
+}
+
+#theWordle-options ul {
+    list-style: none;
+    overflow: hidden;
+    cursor: pointer;
+
+}
+
+#theWordle-options li {
+    padding: .5rem;
+}
+
+#TIPSANDTRICKS {
+    padding: .5rem;
+}
+
+#TIPSANDTRICKS ul {
+    padding: .5rem;
+}
+
+#TIPSANDTRICKS ul li {
+    list-style: none;
+    padding: .5rem;
+}
+
+#TIPSANDTRICKS ul li:hover {
+    background-color: #cfcbcb;
+    cursor: pointer;
+}
+
+#theAthletic {
+    display: flex;
+    flex-direction: row;
+    padding: 1rem;
+    gap: .5rem;
+    cursor: pointer;
+    padding-top: 0;
+}
+
+#SportsEdition {
+    display: flex;
+    flex-direction: row;
+    padding-left: 5rem;
+    gap: .5rem;
+    cursor: pointer;
+}
+
+#NYTCooking {
+    display: flex;
+    flex-direction: row;
+    padding: 1rem;
+    gap: .5rem;
+    cursor: pointer;
+
+}
+
+#NYTWirecutter {
+    display: flex;
+    flex-direction: row;
+    padding: 1rem;
+    gap: .5rem;
+    cursor: pointer;
+    padding-top: 0;
+}
+
+#PRIVACYSETTINGS {
+    padding-left: 1rem;
+}
+
+#PRIVACYSETTINGS ul {
+    padding: .5rem;
+}
+
+#PRIVACYSETTINGS ul li {
+    list-style: none;
+    padding: .5rem;
+    cursor: pointer;
+}
+
+#sidebarFooter {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    width: 90%;
+    border-top: 1px solid #000;
+    padding: 2rem;
+    position: sticky;
+    bottom: 0;
+    background-color: white;
+}
+
+#sidebar-sub-button {
+    padding: .5rem 1.5rem;
+    color: white;
+    background-color: #000;
+    border: none;
+    border-radius: .2rem;
+}
+
+#sidebar-login-button {
+    padding: .5rem 1.5rem;
+    border-radius: .2rem;
+    border: 1px solid black;
+
+}
+
+#sidebar-login-button:hover {
+    background-color: #000;
+    color: white;
+    cursor: pointer;
+}
+
+#sidebar-sub-button:hover {
+    background-color: #272727;
+    cursor: pointer;
+
+}
+
+#spellingBee {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    padding: 3rem;
+    padding-top: 6rem;
+}
+
+#spellingBee-heading {
+    font-weight: 900;
+    font-size: 37px;
+    font-family: Georgia, serif;
+
+
+    /* padding-left: 2.5rem; */
+    /* padding-top: 500px; */
+}
+
+#spellingBee-date {
+    font-size: x-large;
+    font-family: 'Inter', sans-serif;
+}
+
+#option {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+
+}
+
+#option nav {
+    width: 100%;
+    border: 1px solid rgb(170, 170, 170);
+}
+
+
+#option ul {
+    display: flex;
+    flex-direction: row-reverse;
+    width: 95%;
+    list-style: none;
+    font-size: large;
+}
+
+#option ul li {
+    padding: 1rem;
+
+}
+
+#option ul li:hover {
+    cursor: pointer;
+    background-color: #aaaaaa;
+}
+
+#more {
+    border: none;
+    display: none;
+}
+
+#inputOfGame {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 90%;
+    padding: 2rem;
+
+}
+
+#words {
+    caret-color: rgb(189, 189, 1);
+    height: 50px;
+    width: 250px;
+    font-size: xx-large;
+    border: none;
+    outline: none;
+    box-shadow: none;
+    text-align: center;
+}
+
+#words::placeholder{
+    color: #000;
+}
+
+.hexagon {
+    display: flex;
+    color: #000;
+    position: relative;
+    background-color: rgb(194, 191, 191);
+    border-radius: 10px;
+    width: 100px;
+    height: 63px;
+    box-sizing: border-box;
+    /* transition: all 1s; */
+    border: 4px solid transparent;
+}
+
+.hexagon:before,
+.hexagon:after {
+    content: "";
+    border: inherit;
+    position: absolute;
+    top: -4px;
+    left: -4px;
+    background-color: rgb(194, 191, 191);
+    border-radius: inherit;
+    height: 100%;
+    width: 100%;
+}
+
+.hexagon:before {
+    transform: rotate(120deg);
+}
+
+.hexagon:after {
+    transform: rotate(-120deg);
+}
+
+#hexagons-Outer-Box{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 90%;
+    background-color: transparent;
+    padding: 3rem 2rem;
+}
+
+#Outer-Box{
+display: flex;
+justify-content: flex-start;
+align-items: flex-start;
+flex-direction: column;
+padding: 1rem;
+background-color: transparent;
+
+}
+
+
+
+.honeycomb {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: .5rem; 
+  margin-top: 50px;
+}
+
+.hex-row {
+  display: flex;
+  justify-content: center;
+  gap: .5rem; 
+}
+
+
+.row-top,
+.row-bottom {
+  margin-left: 1px; 
+}
+
+.hex {
+  width: 5rem;
+  height: 3rem;
+  background-color: rgb(207, 207, 207);
+  position: relative;
+  clip-path: polygon(
+    25% 0%, 75% 0%, 
+    100% 50%, 
+    75% 100%, 25% 100%, 
+    0% 50%
+  );
+  color: #000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hex:hover {
+cursor: pointer;
+}
+
+
+
+#hex4{
+    background-color: yellow;
+}
+
+#white-space{
+    display: block;
+}
+
+#description {
+    padding-top: 5rem;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    color: #000;
+    flex-wrap: wrap;
+}
+
+
+#ABOUT-NEW-YORK-TIMES-GAMES {
+    text-decoration: none;
+    color: #000;
+
+}
+
+#ABOUT-NEW-YORK-TIMES-GAMES h5 {
+    font-size: 12px;
+    line-height: 14px;
+    letter-spacing: .75px;
+    text-transform: uppercase;
+    font-weight: 700;
+}
+
+#ABOUT-NEW-YORK-TIMES-GAMES p {
+    font-family: nyt-cheltenham, Georgia;
+    line-height: 28px;
+    font-weight: 300;
+    letter-spacing: .5px;
+    font-size: 20px;
+}
+
+#crossword-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    line-height: 1.5;
+
+
+}
+
+#crossword-list a {
+    text-decoration: none;
+    color: #000;
+
+}
+
+#crossword-list a:hover {
+    text-decoration: underline;
+}
+
+#community {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    line-height: 1.5;
+}
+
+#community a {
+    text-decoration: none;
+    color: #000;
+}
+
+#community a:hover {
+    text-decoration: underline;
+
+}
+
+#NEW-YORK-TIMES-GAMES ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    line-height: 1.5;
+
+}
+
+#NEW-YORK-TIMES-GAMES a {
+    text-decoration: none;
+    color: #000;
+
+}
+
+#NEW-YORK-TIMES-GAMES a:hover {
+    text-decoration: underline;
+
+}
+
+#learn-more ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    line-height: 1.5;
+
+
+
+}
+
+
+#learn-more a {
+    text-decoration: none;
+    color: #000;
+}
+
+#learn-more a:hover {
+    text-decoration: underline;
+
+}
+
+footer {
+    display: flex;
+    justify-content: center;
+    padding-top: 1rem;
+    padding-bottom: 2rem;
+}
+
+footer a {
+    text-decoration: none;
+    color: #000;
+    padding-left: .5rem;
+    padding-right: .5rem;
+    font-size: smaller;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+footer p {
+    color: #000;
+    font-size: smaller;
+
+}
+
+
+#new-york-times-games {
+    padding-top: 1rem;
+}
+
+
+.theCrossworld {
+    width: 90%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    cursor: pointer;
+    border-bottom: 1px solid rgb(214, 214, 214);
+    padding: .75rem;
+    border-left: .4rem solid transparent;
+}
+
+.theCrossworld:hover {
+    border-left: .4rem solid rgb(141, 178, 190);
+    transform: none;
+    transition: none;
+    background-color: #9b9b9b17;
+}
+
+
+.theCrossworld-heading {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 1rem;
+    cursor: pointer;
+    font-style: bold;
+}
+
+.theMini {
+    width: 90%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    cursor: pointer;
+    border-bottom: 1px solid rgb(214, 214, 214);
+    padding: .75rem;
+    border-left: .4rem solid transparent;
+}
+
+.theMini:hover {
+    border-left: .4rem solid rgba(145, 178, 189, 0.774);
+    transform: none;
+    transition: none;
+    background-color: #9b9b9b17;
+}
+
+
+.theMini-heading {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 1rem;
+    cursor: pointer;
+    font-style: bold;
+}
+
+.theConnections {
+    width: 90%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    cursor: pointer;
+    border-bottom: 1px solid rgb(214, 214, 214);
+    padding: .75rem;
+    border-left: .4rem solid transparent;
+}
+
+.theConnections:hover {
+    border-left: .4rem solid rgb(255, 198, 253);
+    transform: none;
+    transition: none;
+    background-color: #9b9b9b17;
+}
+
+
+.theConnections-heading {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 1rem;
+    cursor: pointer;
+    font-style: bold;
+}
+
+.theSpellbee {
+    width: 90%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    cursor: pointer;
+    border-bottom: 1px solid rgb(214, 214, 214);
+    padding: .75rem;
+    border-left: .4rem solid transparent;
+}
+
+.theSpellbee:hover {
+    border-left: .4rem solid rgb(242, 253, 80);
+    transform: none;
+    transition: none;
+    background-color: #9b9b9b17;
+}
+
+
+.theSpellbee-heading {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 1rem;
+    cursor: pointer;
+    font-style: bold;
+}
+
+.theWordle {
+    width: 90%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    cursor: pointer;
+    border-bottom: 1px solid rgb(214, 214, 214);
+    padding: .75rem;
+    border-left: .4rem solid transparent;
+}
+
+.theWordle:hover {
+    border-left: .4rem solid rgb(176, 184, 181);
+    transform: none;
+    transition: none;
+    background-color: #9b9b9b17;
+}
+
+
+.theWordle-heading {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 1rem;
+    cursor: pointer;
+    font-style: bold;
+}
+
+.theLetterBox {
+    width: 90%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    cursor: pointer;
+    border-bottom: 1px solid rgb(214, 214, 214);
+    padding: .75rem;
+    border-left: .4rem solid transparent;
+}
+
+.theLetterBox:hover {
+    border-left: .4rem solid rgb(247, 139, 139);
+    transform: none;
+    transition: none;
+    background-color: #9b9b9b17;
+}
+
+
+.theLetterBox-heading {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 1rem;
+    cursor: pointer;
+    font-style: bold;
+}
+
+.theStrands {
+    width: 90%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    cursor: pointer;
+    border-bottom: 1px solid rgb(214, 214, 214);
+    padding: .75rem;
+    border-left: .4rem solid transparent;
+}
+
+.theStrands:hover {
+    border-left: .4rem solid rgb(158, 177, 184);
+    transform: none;
+    transition: none;
+    background-color: #9b9b9b17;
+}
+
+
+.theStrands-heading {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 1rem;
+    cursor: pointer;
+    font-style: bold;
+}
+
+.theTiles {
+    width: 90%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    cursor: pointer;
+    border-bottom: 1px solid rgb(157, 255, 170);
+    padding: .75rem;
+    border-left: .4rem solid transparent;
+}
+
+.theTiles:hover {
+    border-left: .4rem solid rgb(141, 178, 190);
+    transform: none;
+    transition: none;
+    background-color: #9b9b9b17;
+}
+
+
+.theTiles-heading {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 1rem;
+    cursor: pointer;
+    font-style: bold;
+}
+
+.theSudoku {
+    width: 90%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    cursor: pointer;
+    border-bottom: 1px solid rgb(214, 214, 214);
+    padding: .75rem;
+    border-left: .4rem solid transparent;
+}
+
+.theSudoku:hover {
+    border-left: .4rem solid rgb(252, 182, 102);
+    transform: none;
+    transition: none;
+    background-color: #9b9b9b17;
+}
+
+
+.theSudoku-heading {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 1rem;
+    cursor: pointer;
+    font-style: bold;
+}
+
+
+
+
+#viewallgame{
+    width: 100%;
+    padding: 1rem;
+}
+
+#viewallgame:hover{
+    background-color: #9b9b9b17;
+    cursor: pointer;
+}
+
+#viewallgame p{
+    font-weight: bold;
+}
+
+#theCrossworld-options{
+    overflow: hidden;
+    height: 0;
+    transition: height 0.3s ease;
+}
+
+#theCrossworld-options ul{
+    list-style: none;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+#theCrossworld-options li{
+    padding: .5rem;
+}
+
+#theMini-options{
+    overflow: hidden;
+    height: 0;
+    transition: height 0.3s ease;
+}
+
+#theMini-options ul{
+    list-style: none;
+    overflow: hidden;
+    cursor: pointer;
+
+}
+
+#theMini-options li{
+    padding: .5rem;
+}
+
+#theConnections-options{
+    overflow: hidden;
+    height: 0;
+    transition: height 0.3s ease;
+}
+
+#theConnections-options ul{
+    list-style: none;
+    overflow: hidden;
+    cursor: pointer;
+
+}
+
+#theConnections-options li{
+    padding: .5rem;
+}
+
+#theSpellbee-options{
+    overflow: hidden;
+    height: 0;
+    transition: height 0.3s ease;
+}
+
+#theSpellbee-options ul{
+    list-style: none;
+    overflow: hidden;
+    cursor: pointer;
+
+}
+
+#theSpellbee-options li{
+    padding: .5rem;
+}
+
+#theWordle-options{
+    overflow: hidden;
+    height: 0;
+    transition: height 0.3s ease;
+}
+
+#theWordle-options ul{
+    list-style: none;
+    overflow: hidden;
+    cursor: pointer;
+
+}
+
+#theWordle-options li{
+    padding: .5rem;
+}
+
+#TIPSANDTRICKS{
+padding: .5rem;
+}
+
+#TIPSANDTRICKS ul{
+    padding: .5rem;
+}
+
+#TIPSANDTRICKS ul li{
+    list-style: none;
+    padding: .5rem;
+}
+
+#TIPSANDTRICKS ul li:hover{
+    background-color: #cfcbcb;
+    cursor: pointer;
+}
+
+#theAthletic{
+    display: flex;
+    flex-direction: row;
+    padding: 1rem;
+    gap: .5rem;
+    cursor: pointer;
+    padding-top: 0;
+}
+#SportsEdition{
+    display: flex;
+    flex-direction: row;
+    padding-left: 5rem;
+    gap: .5rem;
+    cursor: pointer;
+}
+#NYTCooking{
+    display: flex;
+    flex-direction: row;
+    padding: 1rem;
+    gap: .5rem;
+    cursor: pointer;
+
+}
+#NYTWirecutter{
+    display: flex;
+    flex-direction: row;
+    padding: 1rem;
+    gap: .5rem;
+    cursor: pointer;
+    padding-top: 0;
+}
+
+#PRIVACYSETTINGS{
+    padding-left: 1rem;
+}
+#PRIVACYSETTINGS ul{
+    padding: .5rem;
+}
+#PRIVACYSETTINGS ul li{
+    list-style: none;
+    padding: .5rem;
+    cursor: pointer;
+}
+
+#sidebarFooter{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    width: 90%;
+    border-top:1px solid #000;
+    padding: 2rem;
+    position:sticky;
+    bottom: 0;
+    background-color: white;
+}
+
+#sidebar-sub-button{
+    padding: .5rem 1.5rem;
+    color: white;
+    background-color: #000;
+    border: none;
+    border-radius: .2rem;
+}
+
+#sidebar-login-button{
+    padding: .5rem 1.5rem;
+    border-radius: .2rem;
+    border: 1px solid black;
+
+}
+
+#sidebar-login-button:hover{
+background-color: #000;
+color: white;
+cursor: pointer;
+}
+
+#sidebar-sub-button:hover{
+background-color: #272727;
+cursor: pointer;
+
+}
+
+#enterbutton{
+    padding: 1rem 2rem;
+    color: white;
+    background-color: #000;
+    border: none;
+    border-radius: 10px;
+}
+
+#enterbutton:hover{
+    cursor: pointer;
+    background-color: #ffffff;
+    color: #000;
+    border: 1px solid black;
+}

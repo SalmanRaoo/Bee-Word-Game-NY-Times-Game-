@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WordBee Game</title>
+    <link rel="stylesheet" href="wordbee.css">
+</head>
+
+<body>
+    <header>
+        <div id="right">
+            <div id="menu" class="closebtn" onclick="menu(this); openNavBar()">
+                <div class="bar1"></div>
+                <div class="bar2"></div>
+                <div class="bar3"></div>
+            </div>
+
+            <div id="iconandgame">
+                <div id="image">
+                    <img src="../wordbeegame/images/download.png" height="25px" />
+                    <div class="vertical-line"></div>
+
+                    <span id="game">Games</span>
+                </div>
+            </div>
+        </div>
+        <div id="left">
+            <button id="subscribe">SUBSCRIBE</button>
+            <button id="login">LOG IN</button>
+        </div>
+    </header>
+    <main id="main">
+        <div id="menuSideBar" class="sidebar">
+            <div id="sidebar-img">
+                <img src="../wordbeegame/images/bento_image.svg" height="190px" alt="">
+                <div id="sidebar-heading-text">
+                    <h2>Subscribe and get <br> a free Games hat.</h2>
+                    <p>Choose your favorate hat <br> with an annual subscription.</p>
+                    <a href="#">Subscribe now</a>
+                </div>
+            </div>
+            <div id="expand-all">
+                <button id="expand" onclick="expand()">+ Expand All</button>
+            </div>
+            <div id="News">
+                <h5>NEWS</h5>
+            </div>
+            <div id="link">
+                <img src="../wordbeegame/images/NYT-Icon-Normalized.svg">
+                <a href="#">The New York Times</a>
+            </div>
+            <div id="new-york-times-games">
+                <h5>NEW YORK TIMES GAMES</h5>
+            </div>
+            <div class="theCrossworld">
+                <div class="theCrossworld-heading">
+                    <img src="../wordbeegame/images/daily.svg" alt="">
+                    <h4><strong>The Crossword</strong></h4>
+                </div>
+                <div class="theCrossworld-select">
+
+                    <img id="theCrossWord-img" src="../wordbeegame/images/arrow-down.svg" onclick="theCrossword()"
+                        alt="">
+                </div>
+            </div>
+            <div id="theCrossworld-options">
+
+                <ul>
+                    <li>The Crossword Archives</li>
+                    <li>Monthly Bonus puzzle</li>
+                    <li>Statistics</li>
+                    <li>How to Solve The New York Times <br> Crossword</li>
+                </ul>
+            </div>
+            <div class="theMini">
+                <div class="theMini-heading">
+                    <img src="../wordbeegame/images/mini.svg" alt="">
+                    <h4><strong>The Mini</strong></h4>
+                </div>
+                <div class="theMini-select">
+
+                    <img id="theMini-img" src="../wordbeegame/images/arrow-down.svg" onclick="theMini()" alt="">
+                </div>
+            </div>
+            <div id="theMini-options">
+
+                <ul>
+                    <li>The Mini Archives</li>
+                    <li>LeaderBoard</li>
+                </ul>
+            </div>
+            <div class="theConnections">
+                <div class="theConnections-heading">
+                    <img src="../wordbeegame/images/connections.svg" alt="">
+                    <h4><strong>Connections</strong></h4>
+                </div>
+                <div class="theConnections-select">
+
+                    <img id="theConnections-img" src="../wordbeegame/images/arrow-down.svg" onclick="theConnections()"
+                        alt="">
+                </div>
+            </div>
+            <div id="theConnections-options">
+
+                <ul>
+                    <li>Connections Archives</li>
+                    <li>Connections Companions</li>
+                    <li>Connections Bot</li>
+                </ul>
+            </div>
+            <div class="theSpellbee">
+                <div class="theSpellbee-heading">
+                    <img src="../wordbeegame/images/spelling-bee.svg" alt="">
+                    <h4><strong>Spelling Bee</strong></h4>
+                </div>
+                <div class="theSpellbee-select">
+
+                    <img id="theSpellbee-img" src="../wordbeegame/images/arrow-down.svg" onclick="theSpellbee()" alt="">
+                </div>
+            </div>
+            <div id="theSpellbee-options">
+
+                <ul>
+                    <li>Past Pazzles</li>
+                    <li>Spelling Bee Forum</li>
+                </ul>
+            </div>
+            <div class="theWordle">
+                <div class="theWordle-heading">
+                    <img src="../wordbeegame/images/wordle.svg" alt="">
+                    <h4><strong>Wordle</strong></h4>
+                </div>
+                <div class="theWordle-select">
+
+                    <img id="theWordle-img" src="../wordbeegame/images/arrow-down.svg" onclick="theWordle()" alt="">
+                </div>
+            </div>
+            <div id="theWordle-options">
+
+                <ul>
+                    <li>Wordle Archives</li>
+                    <li>Wordle Reviews</li>
+                    <li>WordleBot: Your Daily, Personalized Wordle <br> Score</li>
+                </ul>
+            </div>
+            <div class="theLetterBox">
+                <div class="theLetterBox-heading">
+                    <img src="../wordbeegame/images/letter-boxed.svg" alt="">
+                    <h4><strong>Letter Boxed</strong></h4>
+                </div>
+            </div>
+            <div class="theStrands">
+                <div class="theStrands-heading">
+                    <img src="../wordbeegame/images/strands.svg" alt="">
+                    <h4><strong>Strands</strong></h4>
+                </div>
+            </div>
+            <div class="theTiles">
+                <div class="theTiles-heading">
+                    <img src="../wordbeegame/images/tiles.svg" alt="">
+                    <h4><strong>Tiles</strong></h4>
+                </div>
+            </div>
+            <div class="theSudoku">
+                <div class="theSudoku-heading">
+                    <img src="../wordbeegame/images/sudoku-card-icon.svg" height="20px">
+                    <h4><strong>Sudoku</strong></h4>
+                </div>
+            </div>
+            <div id="viewallgame">
+                <p>View all Games</p>
+            </div>
+            <div id="TIPSANDTRICKS">
+                <h5>TIPS AND TRICKS</h5>
+                <ul>
+                    <li>NYT Daily Wordplay Column</li>
+                    <li>Game Tips</li>
+                    <li>Game Features</li>
+                </ul>
+            </div>
+            <div id="theAthletic">
+                <img src="../wordbeegame/images/Athletic-Icon-Normalized.svg" alt="">
+                <p>The Athletic</p>
+            </div>
+            <div id="SportsEdition">
+                <img src="../wordbeegame/images/NYT-Connections-Sports-Icon.svg" alt="">
+                <p>Connections: Sports Edition</p>
+            </div>
+            <div id="NYTCooking">
+                <img src="../wordbeegame/images/Cooking-Icon-Normalized.svg" alt="">
+                <p>NEW YORK TIMES Cooking</p>
+            </div>
+            <div id="NYTWirecutter">
+                <img src="../wordbeegame/images/Wirecutter-Icon-Normalized.svg" alt="">
+                <p>NEW YORK TIMES Wirecutter</p>
+            </div>
+            <div id="PRIVACYSETTINGS">
+                <h5>PRIVACY SETTING</h5>
+                <ul>
+                    <li>Privacy Policy</li>
+                    <li>Privacy FAQ</li>
+                    <li>Delete My Account</li>
+                </ul>
+            </div>
+            <div id="sidebarFooter">
+                <button id="sidebar-sub-button">SUBSCRIBE</button>
+                <button id="sidebar-login-button">LOG IN</button>
+            </div>
+        </div>
+
+
+        <div id="spellingBee">
+            <span id="spellBeespan">
+                <span id="spellingBee-heading">Spelling Bee</span>
+                <span id="spellingBee-date">July 16, 2025</span>
+            </span>
+            <p>Edit by Salman Rao</p>
+        </div>
+        <div id="option">
+            <nav>
+                <ul>
+                    <li><label for="more" onclick="toggleMore()">More</label>
+                        <select name="more" id="more">
+                            <option value="howToPlay">How To Play</option>
+                            <option value="Rankings">Rankings</option>
+                            <option value="community">Community <img src="../wordbeegame/images/external-link.svg"
+                                    alt=""></option>
+                            <option value="Pastpuzzles">Past Puzzles <img src="../wordbeegame/images/external-link.svg"
+                                    alt=""></option>
+                        </select>
+                    </li>
+                    <li>Hints <img src="../wordbeegame/images/external-link.svg" alt=""></li>
+                    <li>Play Yesterday's Puzzles <img src="../wordbeegame/images/external-link.svg" alt=""></li>
+                    <li>Stats</li>
+
+                </ul>
+            </nav>
+        </div>
+        <div id="inputOfGame">
+            <input type="text" id="words" placeholder="Type or Click" autofocus>
+        </div>
+        <div id="hexagons-Outer-Box">
+            <div id="Outer-Box">
+                <div class="honeycomb">
+                    <div class="hex-row row-top">
+                        <div class="hex" id="hex1">
+                            <h3 id="i">I</h3>
+                        </div>
+                        <div class="hex" id="hex2">
+                            <h3 id="t">T</h3>
+                        </div>
+                    </div>
+                    <div class="hex-row row-middle">
+                        <div class="hex" id="hex3">
+                            <h3 id="n">N</h3>
+                        </div>
+                        <div class="hex" id="hex4">
+                            <h3 id="c">C</h3>
+                        </div>
+                        <div class="hex" id="hex5">
+                            <h3 id="g">G</h3>
+                        </div>
+                    </div>
+                    <div class="hex-row row-bottom">
+                        <div class="hex" id="hex6">
+                            <h3 id="a">A</h3>
+                        </div>
+                        <div class="hex" id="hex7">
+                            <h3 id="v">V</h3>
+                        </div>
+                    </div>
+                    <br>
+                    <br>
+                    <button id="enterbutton" onclick="submitWord()">Enter</button>
+                </div>
+                <div id="wordList"></div>
+
+
+
+
+
+        </div>
+
+
+            </div>
+
+            <div id="white-space">
+        </div> 
+<div id="description">
+            <div id="ABOUT-NEW-YORK-TIMES-GAMES">
+                <h5>ABOUT NEW YORK TIMES GAMES</h5><br>
+                <p>Since the launch of the Crossword in 1942, The Times has <br> captivated solvers by providing
+                    engaging word and logic <br> games. In 2014, we introduced the Mini Crossword — <br> followed by
+                    Spelling Bee, Letter Boxed, Tiles, Wordle, <br> Connections and more. We strive to offer puzzles for
+                    all skill <br> levels that everyone can enjoy playing every day.</p>
+                <br>
+                <p><a href="#">Subscribe now</a> for unlimited access.</p>
+            </div>
+            <div id="NEW-YORK-TIMES-GAMES">
+                <p><strong>NEW YORK TIMES GAMES</strong></p>
+                <ul>
+                    <li><a href="#"><img src="../wordbeegame/images/daily.svg" height="20px"> The Crossword</a></li>
+                    <li><a href="#"><img src="../wordbeegame/images/Mini-Icon-np.svg" height="20px"> The Mini
+                            Crossword</a></li>
+                    <li><a href="#"><img src="../wordbeegame/images/spelling-bee-icon.svg" height="20px"> Spell Bee</a>
+                    </li>
+                    <li><a href="#"><img src="../wordbeegame/images/Wordle-Icon-np.svg" height="20px"> Wordle</a></li>
+                    <li><a href="#"><img src="../wordbeegame/images/strands.svg" height="20px"> Strands</a></li>
+                    <li><a href="#"><img src="../wordbeegame/images/Connections-Icon-np.svg" height="20px">
+                            Connections</a></li>
+                    <li><a href="#"><img src="../wordbeegame/images/tiles.svg" height="20px"> Tiles</a></li>
+                    <li><a href="#"><img src="../wordbeegame/images/letter-boxed.svg" height="20px"> Letter Boxed</a>
+                    </li>
+                    <li><a href="#"><img src="../wordbeegame/images/sudoku-card-icon.svg" height="20px"> Sudoku</a></li>
+                    <li><a href="#"><img src=""> All Game</a></li>
+
+                </ul>
+            </div>
+
+            <div id="crossword">
+                <p id="CROSSWORDS"><strong>CROSSWORDS</strong></p>
+                <ul id="crossword-list">
+                    <li><a href="#"> Crossword Archives </a></li>
+                    <li><a href="#"> Statistics </a></li>
+                    <li><a href="#"> leaderboards </a></li>
+                    <li><a href="#"> Submit a Crossword </a></li>
+                </ul>
+                <br><br>
+                <p><strong>COMMUNITY</strong></p>
+                <ul id="community">
+                    <li><a href="#"> Gameplay Stories </a></li>
+                    <li><a href="#"> Spelling Bee Forum </a></li>
+                    <li><a href="#"> Games Threads </a></li>
+                </ul>
+            </div>
+
+            <div id="learn-more">
+                <p><strong>LEARN MORE</strong></p>
+                <ul>
+                    <li><a href="#"> FAQs </a></li>
+                    <li><a href="#"> Gift Subscription </a></li>
+                    <li><a href="#"> Shop the Games Collection </a></li>
+                    <li><a href="#"> Download the App </a></li>
+
+                </ul>
+            </div>
+
+    </main>
+    <footer>
+        <a href="#">&copy; The NewYorkTimes Company</a>
+        <p><strong>|</strong></p>
+        <a href="#">NYTimes.com</a>
+        <p><strong>|</strong></p>
+        <a href="#">Sitemap</a>
+        <p><strong>|</strong></p>
+        <a href="#">PrivacyPolicy</a>
+        <p><strong>|</strong></p>
+        <a href="#">Terms of Service</a>
+        <p><strong>|</strong></p>
+        <a href="#">Term of Sale</a>
+    </footer>
+
+
+
+
+
+
+
+
+
+</body>
+<script src="wordbeegame.js"></script>
+
+</html>
